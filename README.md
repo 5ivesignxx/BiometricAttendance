@@ -202,4 +202,5 @@ The app requests the following at runtime:
 6. **Root detection**: Consider adding root/jailbreak detection to prevent
    GPS spoofing on rooted devices.
 #   B i o m e t r i c A t t e n d a n c e  
+ #   B i o m e t r i c A t t e n d a n c e  
  
