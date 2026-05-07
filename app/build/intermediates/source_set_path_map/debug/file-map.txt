@@ -1,0 +1,49 @@
+com.attendance.biometric.app-play-services-base-18.1.0-0 C:\Users\rando\.gradle\caches\transforms-3\01c7da4af7df532a507a2b3562783556\transformed\play-services-base-18.1.0\res
+com.attendance.biometric.app-appcompat-resources-1.6.1-1 C:\Users\rando\.gradle\caches\transforms-3\099c86092f2d8fc1c9f8e386522b8cca\transformed\appcompat-resources-1.6.1\res
+com.attendance.biometric.app-viewpager2-1.1.0-beta02-2 C:\Users\rando\.gradle\caches\transforms-3\0c6cfd86e3d6c010ff1ab4554ba39566\transformed\viewpager2-1.1.0-beta02\res
+com.attendance.biometric.app-startup-runtime-1.1.1-3 C:\Users\rando\.gradle\caches\transforms-3\1204465cdd5eaf5abda23063a54f22ff\transformed\startup-runtime-1.1.1\res
+com.attendance.biometric.app-lifecycle-runtime-ktx-2.7.0-4 C:\Users\rando\.gradle\caches\transforms-3\16d79357dcf19864ac8b253bb2bf59ab\transformed\lifecycle-runtime-ktx-2.7.0\res
+com.attendance.biometric.app-lifecycle-livedata-2.7.0-5 C:\Users\rando\.gradle\caches\transforms-3\16ed5a7eaf14286faf0795e9cdd510eb\transformed\lifecycle-livedata-2.7.0\res
+com.attendance.biometric.app-lifecycle-livedata-core-2.7.0-6 C:\Users\rando\.gradle\caches\transforms-3\29fe5798c5c8bc17951dba375236a130\transformed\lifecycle-livedata-core-2.7.0\res
+com.attendance.biometric.app-biometric-1.1.0-7 C:\Users\rando\.gradle\caches\transforms-3\2cdf0d9adeb97b52e79ea3b0a880c758\transformed\biometric-1.1.0\res
+com.attendance.biometric.app-emoji2-views-helper-1.2.0-8 C:\Users\rando\.gradle\caches\transforms-3\3940e4481cafc015d048bee1d52987b5\transformed\emoji2-views-helper-1.2.0\res
+com.attendance.biometric.app-profileinstaller-1.3.0-9 C:\Users\rando\.gradle\caches\transforms-3\396e8edb5a3bb33580a1c9c7ae5b3ed9\transformed\profileinstaller-1.3.0\res
+com.attendance.biometric.app-lifecycle-process-2.7.0-10 C:\Users\rando\.gradle\caches\transforms-3\3cf01af72ff327277aba83f599dea305\transformed\lifecycle-process-2.7.0\res
+com.attendance.biometric.app-cardview-1.0.0-11 C:\Users\rando\.gradle\caches\transforms-3\3d1c4093009ddb1363e5fae00dcd7923\transformed\cardview-1.0.0\res
+com.attendance.biometric.app-play-services-basement-18.1.0-12 C:\Users\rando\.gradle\caches\transforms-3\4827a05780083fcbf820306c7450617a\transformed\play-services-basement-18.1.0\res
+com.attendance.biometric.app-savedstate-ktx-1.2.1-13 C:\Users\rando\.gradle\caches\transforms-3\49d33b2565dd48fc75113421e7df6a48\transformed\savedstate-ktx-1.2.1\res
+com.attendance.biometric.app-activity-1.8.2-14 C:\Users\rando\.gradle\caches\transforms-3\4b894829b2c175a0bf0e7d7ac2a725ea\transformed\activity-1.8.2\res
+com.attendance.biometric.app-core-1.12.0-15 C:\Users\rando\.gradle\caches\transforms-3\516601e0be89dc3bd257a02a3863bb44\transformed\core-1.12.0\res
+com.attendance.biometric.app-fragment-ktx-1.6.2-16 C:\Users\rando\.gradle\caches\transforms-3\52b4684445c23465e2f9b351c6b0f4dc\transformed\fragment-ktx-1.6.2\res
+com.attendance.biometric.app-constraintlayout-2.1.4-17 C:\Users\rando\.gradle\caches\transforms-3\56585eaa9c1347ea1c82ae22df1ef46d\transformed\constraintlayout-2.1.4\res
+com.attendance.biometric.app-lifecycle-viewmodel-savedstate-2.7.0-18 C:\Users\rando\.gradle\caches\transforms-3\580f7ff2e490bc4c31a8275e4d6656fb\transformed\lifecycle-viewmodel-savedstate-2.7.0\res
+com.attendance.biometric.app-customview-poolingcontainer-1.0.0-19 C:\Users\rando\.gradle\caches\transforms-3\5be0efee9fa6c97f3a6d71f46f7220b5\transformed\customview-poolingcontainer-1.0.0\res
+com.attendance.biometric.app-sqlite-2.4.0-20 C:\Users\rando\.gradle\caches\transforms-3\636adb9df552c1a62c21d46dc0c753a0\transformed\sqlite-2.4.0\res
+com.attendance.biometric.app-room-ktx-2.6.1-21 C:\Users\rando\.gradle\caches\transforms-3\647f43ede4e3c681b1130d00cf769197\transformed\room-ktx-2.6.1\res
+com.attendance.biometric.app-lifecycle-viewmodel-2.7.0-22 C:\Users\rando\.gradle\caches\transforms-3\65f5b6eaccdea6de6e162c556d91b864\transformed\lifecycle-viewmodel-2.7.0\res
+com.attendance.biometric.app-annotation-experimental-1.3.0-23 C:\Users\rando\.gradle\caches\transforms-3\7086da2c66178df4235f93aeeccc035a\transformed\annotation-experimental-1.3.0\res
+com.attendance.biometric.app-core-ktx-1.12.0-24 C:\Users\rando\.gradle\caches\transforms-3\77689fea6546c15d61aa77879967c3de\transformed\core-ktx-1.12.0\res
+com.attendance.biometric.app-core-runtime-2.2.0-25 C:\Users\rando\.gradle\caches\transforms-3\7c6c437a963cf594cc6dac94678b2e17\transformed\core-runtime-2.2.0\res
+com.attendance.biometric.app-lifecycle-livedata-core-ktx-2.7.0-26 C:\Users\rando\.gradle\caches\transforms-3\833224d1add645719f1b76204301cf55\transformed\lifecycle-livedata-core-ktx-2.7.0\res
+com.attendance.biometric.app-appcompat-1.6.1-27 C:\Users\rando\.gradle\caches\transforms-3\8c8f9021c51cf9cdbafca271dcf23e67\transformed\appcompat-1.6.1\res
+com.attendance.biometric.app-lifecycle-viewmodel-ktx-2.7.0-28 C:\Users\rando\.gradle\caches\transforms-3\986ca294cb1bde11cf43c221611770d6\transformed\lifecycle-viewmodel-ktx-2.7.0\res
+com.attendance.biometric.app-fragment-1.6.2-29 C:\Users\rando\.gradle\caches\transforms-3\991f0f482860c91eb29c7713f5ea3873\transformed\fragment-1.6.2\res
+com.attendance.biometric.app-drawerlayout-1.1.1-30 C:\Users\rando\.gradle\caches\transforms-3\9a8ad33c286d614f0a445cb850605dff\transformed\drawerlayout-1.1.1\res
+com.attendance.biometric.app-activity-ktx-1.8.2-31 C:\Users\rando\.gradle\caches\transforms-3\af0cdecb8b45680d8dbdcd438c90f1ad\transformed\activity-ktx-1.8.2\res
+com.attendance.biometric.app-transition-1.2.0-32 C:\Users\rando\.gradle\caches\transforms-3\b5750178df1b86837a16bc2008fc12c9\transformed\transition-1.2.0\res
+com.attendance.biometric.app-sqlite-framework-2.4.0-33 C:\Users\rando\.gradle\caches\transforms-3\b5b3f4f09bb40e884de1a0d50b58c66e\transformed\sqlite-framework-2.4.0\res
+com.attendance.biometric.app-lifecycle-runtime-2.7.0-34 C:\Users\rando\.gradle\caches\transforms-3\b9736423d4ce5c822f3fadd3f468b54a\transformed\lifecycle-runtime-2.7.0\res
+com.attendance.biometric.app-recyclerview-1.3.2-35 C:\Users\rando\.gradle\caches\transforms-3\beb3aa6e28553af3ac6cb1df62c4f71c\transformed\recyclerview-1.3.2\res
+com.attendance.biometric.app-emoji2-1.2.0-36 C:\Users\rando\.gradle\caches\transforms-3\c37a383eb757264927f46295b66df0e0\transformed\emoji2-1.2.0\res
+com.attendance.biometric.app-coordinatorlayout-1.1.0-37 C:\Users\rando\.gradle\caches\transforms-3\cedfbc70b33daa0c83a4fc42836cad5e\transformed\coordinatorlayout-1.1.0\res
+com.attendance.biometric.app-savedstate-1.2.1-38 C:\Users\rando\.gradle\caches\transforms-3\cf15c58ceed1da4b20a65246c384c8d3\transformed\savedstate-1.2.1\res
+com.attendance.biometric.app-lifecycle-livedata-ktx-2.7.0-39 C:\Users\rando\.gradle\caches\transforms-3\dad4fdae4fcea5ea5e9d61f1fc03fe47\transformed\lifecycle-livedata-ktx-2.7.0\res
+com.attendance.biometric.app-room-runtime-2.6.1-40 C:\Users\rando\.gradle\caches\transforms-3\e39466155b30ba51cdaabd520b84b4d3\transformed\room-runtime-2.6.1\res
+com.attendance.biometric.app-material-1.11.0-41 C:\Users\rando\.gradle\caches\transforms-3\e852d237fee7e084e935619b12f23bce\transformed\material-1.11.0\res
+com.attendance.biometric.app-pngs-42 C:\Users\rando\Downloads\BiometricAttendance (14)\BiometricAttendance\app\build\generated\res\pngs\debug
+com.attendance.biometric.app-resValues-43 C:\Users\rando\Downloads\BiometricAttendance (14)\BiometricAttendance\app\build\generated\res\resValues\debug
+com.attendance.biometric.app-packageDebugResources-44 C:\Users\rando\Downloads\BiometricAttendance (14)\BiometricAttendance\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.attendance.biometric.app-packageDebugResources-45 C:\Users\rando\Downloads\BiometricAttendance (14)\BiometricAttendance\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.attendance.biometric.app-merged_res-46 C:\Users\rando\Downloads\BiometricAttendance (14)\BiometricAttendance\app\build\intermediates\merged_res\debug
+com.attendance.biometric.app-debug-47 C:\Users\rando\Downloads\BiometricAttendance (14)\BiometricAttendance\app\src\debug\res
+com.attendance.biometric.app-main-48 C:\Users\rando\Downloads\BiometricAttendance (14)\BiometricAttendance\app\src\main\res

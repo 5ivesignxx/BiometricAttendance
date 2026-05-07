@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1A237E</color>
+    <color name="primary_dark">#000051</color>
+    <color name="primary_light">#534BAE</color>
+    <color name="accent">#00BCD4</color>
+    <color name="white">#FFFFFF</color>
+    <color name="grey_light">#F5F5F5</color>
+    <color name="grey_medium">#9E9E9E</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="check_in_color">#2E7D32</color>
+    <color name="check_out_color">#C62828</color>
+    <color name="splash_background">#1A237E</color>
+</resources>

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Biometric Attendance</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_in">Sign In</string>
+    <string name="check_in">Check In</string>
+    <string name="check_out">Check Out</string>
+    <string name="view_attendance">View Attendance</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_confirm_password">Confirm Password</string>
+    <string name="already_have_account">Already have an account? Sign In</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+    <string name="no_attendance_yet">No attendance records yet.\nMark your first check-in from the home screen.</string>
+</resources>

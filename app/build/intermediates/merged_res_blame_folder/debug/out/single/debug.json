@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.attendance.biometric.app-merged_res-46:/layout_item_attendance.xml.flat",
+        "source": "com.attendance.biometric.app-main-48:/layout/item_attendance.xml"
+    },
+    {
+        "merged": "com.attendance.biometric.app-merged_res-46:/layout_activity_attendance_list.xml.flat",
+        "source": "com.attendance.biometric.app-main-48:/layout/activity_attendance_list.xml"
+    },
+    {
+        "merged": "com.attendance.biometric.app-merged_res-46:/layout_activity_sign_in.xml.flat",
+        "source": "com.attendance.biometric.app-main-48:/layout/activity_sign_in.xml"
+    },
+    {
+        "merged": "com.attendance.biometric.app-merged_res-46:/layout_activity_splash.xml.flat",
+        "source": "com.attendance.biometric.app-main-48:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.attendance.biometric.app-merged_res-46:/layout_activity_home.xml.flat",
+        "source": "com.attendance.biometric.app-main-48:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.attendance.biometric.app-merged_res-46:/layout_activity_sign_up.xml.flat",
+        "source": "com.attendance.biometric.app-main-48:/layout/activity_sign_up.xml"
+    },
+    {
+        "merged": "com.attendance.biometric.app-merged_res-46:/layout_activity_set_password.xml.flat",
+        "source": "com.attendance.biometric.app-main-48:/layout/activity_set_password.xml"
+    }
+]
